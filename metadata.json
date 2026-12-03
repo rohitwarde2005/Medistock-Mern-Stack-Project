@@ -1,0 +1,6 @@
+{
+  "name": "Medistock",
+  "description": "Free All-India medicine availability discovery, pharmacy batch inventory, counter billing, wholesale procurement, and governance platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

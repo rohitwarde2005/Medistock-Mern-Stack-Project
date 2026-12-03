@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-success: #0F766E;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #CCFBF1;
+  --color-on-success-container: #115E59;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-light-primary: #903F00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #B45309;
+  --color-light-on-primary-container: #FFF1EB;
+
+  --color-light-secondary: #006A63;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #99EFE5;
+  --color-light-on-secondary-container: #004D47;
+
+  --color-light-tertiary: #005998;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0072C0;
+  --color-light-on-tertiary-container: #EEF3FF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FBF9F5;
+  --color-light-on-background: #1B1C1A;
+  --color-light-surface: #FBF9F5;
+  --color-light-surface-dim: #DBDAD6;
+  --color-light-surface-bright: #FBF9F5;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F5F3EF;
+  --color-light-surface-container: #EFEEEA;
+  --color-light-surface-container-high: #EAE8E4;
+  --color-light-surface-container-highest: #E4E2DE;
+  --color-light-on-surface: #1B1C1A;
+  --color-light-surface-variant: #FADDCE;
+  --color-light-on-surface-variant: #564338;
+  --color-light-outline: #897267;
+  --color-light-outline-variant: #DDC1B3;
+  --color-light-inverse-surface: #30312E;
+  --color-light-inverse-on-surface: #F2F0ED;
+  --color-light-inverse-primary: #FFB68E;
+
+  --font-display: "Public Sans", sans-serif;
+  --font-headline: "Public Sans", sans-serif;
+  --font-title: "Manrope", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  html {
+    font-family: "Manrope", sans-serif;
+    background-color: #FBF9F5;
+    color: #1B1C1A;
+  }
+
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+  }
+}
+
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

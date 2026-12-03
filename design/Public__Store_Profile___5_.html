@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medistock — Store Profile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="290c46f061013d70===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#903F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B45309',
+        'light-on-primary-container': '#FFF1EB',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#004D47',
+        'light-tertiary': '#005998',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0072C0',
+        'light-on-tertiary-container': '#EEF3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FADDCE',
+        'light-on-surface-variant': '#564338',
+        'light-outline': '#897267',
+        'light-outline-variant': '#DDC1B3',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB68E',
+        'dark-primary': '#FFB68E',
+        'dark-on-primary': '#532200',
+        'dark-primary-container': '#B45309',
+        'dark-on-primary-container': '#FFF1EB',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0072C0',
+        'dark-on-tertiary-container': '#EEF3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#564338',
+        'dark-on-surface-variant': '#DDC1B3',
+        'dark-outline': '#A48C7F',
+        'dark-outline-variant': '#564338',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#9B4500',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Public Sans"', 'sans-serif'],
+        'headline': ['"Public Sans"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Public+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-6">
+        <a href="#top" class="inline-flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">medication</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">Medistock</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">India Medicine Discovery</span>
+          </div>
+        </a>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6">
+          <a href="#search" class="font-body text-label-lg text-light-primary border-b-2 border-light-primary py-5" data-design-text-token="label-lg">Search medicines</a>
+          <a href="#how" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5" data-design-text-token="label-lg">How pickup works</a>
+        </nav>
+        <button type="button" class="px-4 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">Sign in</button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 py-8">
+      <div class="max-w-5xl mx-auto px-page-margin flex flex-col gap-6">
+
+        <!-- Store Header Card -->
+        <section class="bg-light-surface-container-lowest rounded-lg p-6 border border-light-outline-variant flex flex-col gap-5">
+          <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Janata Medical &amp; Surgicals</h1>
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md" data-design-text-token="label-md">Verified Store</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">742, 100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038</p>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">License: KA-BLR2-20B-44912 · Open 08:00 – 22:00 IST</span>
+            </div>
+
+            <div class="flex flex-wrap gap-2.5">
+              <button type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-light-secondary text-light-on-secondary font-body text-label-lg">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call +91 80 4123 9800</span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-light-surface-container-low text-light-on-surface font-body text-label-lg border border-light-outline-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-lg">Open in Maps</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-low rounded p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Pickup only · Cash and UPI accepted at store counter · Pharmacist verifies prescriptions in person.</span>
+            <a href="#report" class="font-body text-label-md text-light-primary hover:underline whitespace-nowrap" data-design-text-token="label-md">Report inaccurate listing</a>
+          </div>
+        </section>
+
+        <!-- Verified Medicine Offerings -->
+        <section class="flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Recently verified stock at this store</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <article class="bg-light-surface-container-lowest rounded-lg p-5 border border-light-outline-variant flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Metformin Hydrochloride 500 mg</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ER Tablet · Strip of 10 · Verified 1h ago</p>
+              </div>
+              <span class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹42.00</span>
+            </article>
+            <article class="bg-light-surface-container-lowest rounded-lg p-5 border border-light-outline-variant flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Atorvastatin 10 mg</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tablet · Strip of 15 · Verified 2h ago</p>
+              </div>
+              <span class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹72.00</span>
+            </article>
+            <article class="bg-light-surface-container-lowest rounded-lg p-5 border border-light-outline-variant flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Azithromycin 500 mg</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tablet · Strip of 5 · Verified 3h ago</p>
+              </div>
+              <span class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹118.00</span>
+            </article>
+            <article class="bg-light-surface-container-lowest rounded-lg p-5 border border-light-outline-variant flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Paracetamol 650 mg (Dolo-650)</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tablet · Strip of 15 · Verified 1h ago</p>
+              </div>
+              <span class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹33.00</span>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <footer class="bg-light-surface border-t border-light-outline-variant py-6">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Medistock · Store hours and stock are maintained by the pharmacy</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medistock — Medicine Discovery &amp; Store Availability</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="290c46f061013d70===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#903F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B45309',
+        'light-on-primary-container': '#FFF1EB',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#004D47',
+        'light-tertiary': '#005998',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0072C0',
+        'light-on-tertiary-container': '#EEF3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FADDCE',
+        'light-on-surface-variant': '#564338',
+        'light-outline': '#897267',
+        'light-outline-variant': '#DDC1B3',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB68E',
+        'dark-primary': '#FFB68E',
+        'dark-on-primary': '#532200',
+        'dark-primary-container': '#B45309',
+        'dark-on-primary-container': '#FFF1EB',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0072C0',
+        'dark-on-tertiary-container': '#EEF3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#564338',
+        'dark-on-surface-variant': '#DDC1B3',
+        'dark-outline': '#A48C7F',
+        'dark-outline-variant': '#564338',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#9B4500',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Public Sans"', 'sans-serif'],
+        'headline': ['"Public Sans"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Public+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-6">
+        <a href="#top" class="inline-flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">medication</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">Medistock</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">India Medicine Discovery</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6">
+          <a href="#discovery" class="font-body text-label-lg text-light-primary border-b-2 border-light-primary py-5" data-design-text-token="label-lg">Search medicines</a>
+          <a href="#how-pickup-works" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change" data-design-text-token="label-lg">How pickup works</a>
+          <a href="#partner-portals" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change" data-design-text-token="label-lg">For pharmacies</a>
+          <a href="#partner-portals" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change" data-design-text-token="label-lg">For wholesalers</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <!-- COMPONENT: button-tertiary -->
+          <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Sign in</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Search-First Hero -->
+      <section id="discovery" class="bg-light-surface-container-low border-b border-light-outline-variant py-10">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
+          <div class="max-w-3xl flex flex-col gap-3">
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface text-balance">Find verified medicine stock near you</h1>
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">Compare identical pack prices and freshness timestamps across licensed medical stores. Visit the store for pickup and offline prescription verification.</p>
+          </div>
+
+          <!-- Search Console Card -->
+          <form id="medicine-search-form" class="bg-light-surface-container-lowest rounded-lg p-5 border border-light-outline-variant grid grid-cols-1 lg:grid-cols-12 gap-4 items-end">
+            <div class="lg:col-span-5">
+              <!-- COMPONENT: input-field-icon -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Medicine name, strength &amp; form</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3.5 text-light-outline text-title-lg pointer-events-none" aria-hidden="true">search</span>
+                  <input id="medicine-query" type="search" value="Metformin 500 mg" placeholder="e.g. Metformin 500 mg, Dolo 650" class="w-full pl-11 pr-4 py-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition-colors duration-state-change">
+                </div>
+              </label>
+            </div>
+
+            <div class="lg:col-span-4">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">City or 6-digit PIN code</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3.5 text-light-outline text-title-lg pointer-events-none" aria-hidden="true">location_on</span>
+                  <input id="location-query" type="text" value="560038 · Indiranagar, Bengaluru" placeholder="e.g. 560038 or Bengaluru" class="w-full pl-11 pr-4 py-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition-colors duration-state-change">
+                </div>
+              </label>
+            </div>
+
+            <div class="lg:col-span-3">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Search medicines</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Quick Exact-Match Chips -->
+          <div class="flex flex-wrap items-center gap-2.5" role="group" aria-label="Quick medicine searches">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Common searches:</span>
+            <button type="button" data-med-key="metformin" class="med-chip px-3.5 py-1.5 rounded-full text-label-md font-body bg-light-primary text-light-on-primary transition-colors duration-state-change">Metformin 500 mg</button>
+            <button type="button" data-med-key="atorvastatin" class="med-chip px-3.5 py-1.5 rounded-full text-label-md font-body bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">Atorvastatin 10 mg</button>
+            <button type="button" data-med-key="azithromycin" class="med-chip px-3.5 py-1.5 rounded-full text-label-md font-body bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">Azithromycin 500 mg</button>
+            <button type="button" data-med-key="paracetamol" class="med-chip px-3.5 py-1.5 rounded-full text-label-md font-body bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">Paracetamol 650 mg</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Nearby Exact-Match Availability & Pack Comparison -->
+      <section class="py-10">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-6">
+
+          <!-- Canonical Medicine Header & Filters -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-light-outline-variant pb-5">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <h2 id="active-med-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Metformin Hydrochloride 500 mg</h2>
+                <span id="active-med-rx" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-body text-label-md" data-design-text-token="label-md">Offline Rx check</span>
+              </div>
+              <p id="active-med-meta" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Extended-release tablet · Identical pack comparison: Strip of 10 tablets · Showing 3 licensed stores near PIN 560038</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter results">
+              <button type="button" data-filter="all" class="filter-btn px-3.5 py-2 rounded text-label-md font-body bg-light-secondary text-light-on-secondary transition-colors duration-state-change">All stores (3)</button>
+              <button type="button" data-filter="fresh" class="filter-btn px-3.5 py-2 rounded text-label-md font-body bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">Fresh &lt; 24h</button>
+              <button type="button" data-filter="open" class="filter-btn px-3.5 py-2 rounded text-label-md font-body bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">Open now</button>
+            </div>
+          </div>
+
+          <!-- Store Comparison Grid -->
+          <div id="store-results-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+
+            <!-- Store Card 1 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-fresh="true" data-open="true" class="store-card h-full bg-light-surface-container-lowest rounded-lg p-6 flex flex-col justify-between gap-5 border border-light-outline-variant">
+              <div class="flex flex-col gap-4">
+                <header class="flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Janata Medical &amp; Surgicals</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">100 Feet Rd, Indiranagar · 1.4 km</p>
+                  </div>
+                  <div class="text-right">
+                    <span class="store-price font-mono text-title-lg text-light-on-surface tabular-nums block" data-design-text-token="title-lg">₹42.00</span>
+                    <span class="store-unit font-mono text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">₹4.20 / tab</span>
+                  </div>
+                </header>
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <!-- COMPONENT: badge-success -->
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                    <span class="font-body text-label-md" data-design-text-token="label-md">In stock · Verified 1h ago</span>
+                  </span>
+                </div>
+
+                <div class="bg-light-surface-container-low rounded p-3 flex flex-col gap-1">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Open until 22:00 IST today</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cash &amp; UPI accepted at counter · Pickup only</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center gap-2.5 pt-1">
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Call store</span>
+                </button>
+                <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" aria-label="Get directions to Janata Medical and Surgicals">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Directions</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Store Card 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-fresh="true" data-open="true" class="store-card h-full bg-light-surface-container-lowest rounded-lg p-6 flex flex-col justify-between gap-5 border border-light-outline-variant">
+              <div class="flex flex-col gap-4">
+                <header class="flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sri Lakshmi Pharma</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">CMH Road, Bengaluru · 2.1 km</p>
+                  </div>
+                  <div class="text-right">
+                    <span class="store-price font-mono text-title-lg text-light-on-surface tabular-nums block" data-design-text-token="title-lg">₹44.50</span>
+                    <span class="store-unit font-mono text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">₹4.45 / tab</span>
+                  </div>
+                </header>
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                    <span class="font-body text-label-md" data-design-text-token="label-md">In stock · Verified 4h ago</span>
+                  </span>
+                </div>
+
+                <div class="bg-light-surface-container-low rounded p-3 flex flex-col gap-1">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Open 24 hours · Pharmacist on duty</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cash &amp; UPI accepted at counter · Pickup only</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center gap-2.5 pt-1">
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Call store</span>
+                </button>
+                <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" aria-label="Get directions to Sri Lakshmi Pharma">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Directions</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Store Card 3 (Stale Warning Example per FR-DIS-02) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-fresh="false" data-open="true" class="store-card h-full bg-light-surface-container-lowest rounded-lg p-6 flex flex-col justify-between gap-5 border border-light-outline-variant">
+              <div class="flex flex-col gap-4">
+                <header class="flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Arogya Kendra Store</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">HAL 2nd Stage · 3.2 km</p>
+                  </div>
+                  <div class="text-right">
+                    <span class="store-price font-mono text-title-lg text-light-on-surface tabular-nums block" data-design-text-token="title-lg">₹39.00</span>
+                    <span class="store-unit font-mono text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">₹3.90 / tab</span>
+                  </div>
+                </header>
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <!-- COMPONENT: badge-warning -->
+                  <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">schedule</span>
+                    <span class="font-body text-label-md" data-design-text-token="label-md">Stale · Updated 28h ago</span>
+                  </span>
+                </div>
+
+                <div class="bg-light-surface-container-low rounded p-3 flex flex-col gap-1">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Open until 21:30 IST today</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Call store to confirm shelf stock before visiting</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center gap-2.5 pt-1">
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Call store</span>
+                </button>
+                <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" aria-label="Get directions to Arogya Kendra Store">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Directions</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Pickup-Only & Trust Guide -->
+      <section id="how-pickup-works" class="bg-light-surface-container-low border-t border-light-outline-variant py-10">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-light-surface-container-lowest rounded-lg p-6 flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">fact_check</span>
+            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Exact pack comparison</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Prices are compared only across identical strength, dosage form, and pack size—never substituted automatically.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg p-6 flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">update</span>
+            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Transparent stock freshness</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Every listing shows when the store last verified its batch count. Listings older than 24 hours are clearly flagged as stale.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg p-6 flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">storefront</span>
+            <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">In-store pickup &amp; Rx check</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">No online checkout or prescription upload. Visit the counter, present your prescription if required, and pay by cash or UPI.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="partner-portals" class="bg-light-surface border-t border-light-outline-variant py-8">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Medistock</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Free All-India medicine discovery &amp; pharmacy operations platform. Sample pilot data shown.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#report" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Report inaccurate listing</a>
+          <a href="#apply" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Apply as store or wholesaler</a>
+          <a href="#help" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">Help &amp; privacy</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const catalog = {
+        metformin: {
+          title: 'Metformin Hydrochloride 500 mg',
+          rx: 'Offline Rx check',
+          meta: 'Extended-release tablet · Identical pack comparison: Strip of 10 tablets · Showing 3 licensed stores near PIN 560038',
+          query: 'Metformin 500 mg',
+          prices: [
+            { total: '₹42.00', unit: '₹4.20 / tab' },
+            { total: '₹44.50', unit: '₹4.45 / tab' },
+            { total: '₹39.00', unit: '₹3.90 / tab' }
+          ]
+        },
+        atorvastatin: {
+          title: 'Atorvastatin 10 mg',
+          rx: 'Offline Rx check',
+          meta: 'Film-coated tablet · Identical pack comparison: Strip of 15 tablets · Showing 3 licensed stores near PIN 560038',
+          query: 'Atorvastatin 10 mg',
+          prices: [
+            { total: '₹72.00', unit: '₹4.80 / tab' },
+            { total: '₹75.00', unit: '₹5.00 / tab' },
+            { total: '₹68.50', unit: '₹4.57 / tab' }
+          ]
+        },
+        azithromycin: {
+          title: 'Azithromycin 500 mg',
+          rx: 'Strict Rx check at store',
+          meta: 'Film-coated tablet · Identical pack comparison: Strip of 5 tablets · Showing 3 licensed stores near PIN 560038',
+          query: 'Azithromycin 500 mg',
+          prices: [
+            { total: '₹118.00', unit: '₹23.60 / tab' },
+            { total: '₹121.00', unit: '₹24.20 / tab' },
+            { total: '₹114.50', unit: '₹22.90 / tab' }
+          ]
+        },
+        paracetamol: {
+          title: 'Paracetamol 650 mg (Dolo-650)',
+          rx: 'OTC / Counter check',
+          meta: 'Uncoated tablet · Identical pack comparison: Strip of 15 tablets · Showing 3 licensed stores near PIN 560038',
+          query: 'Paracetamol 650 mg',
+          prices: [
+            { total: '₹33.00', unit: '₹2.20 / tab' },
+            { total: '₹34.00', unit: '₹2.27 / tab' },
+            { total: '₹31.50', unit: '₹2.10 / tab' }
+          ]
+        }
+      };
+
+      const chips = document.querySelectorAll('.med-chip');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.store-card');
+      const queryInput = document.getElementById('medicine-query');
+      const medTitle = document.getElementById('active-med-title');
+      const medRx = document.getElementById('active-med-rx');
+      const medMeta = document.getElementById('active-med-meta');
+      const form = document.getElementById('medicine-search-form');
+
+      function selectMedicine(key) {
+        const item = catalog[key];
+        if (!item) return;
+        queryInput.value = item.query;
+        medTitle.textContent = item.title;
+        medRx.textContent = item.rx;
+        medMeta.textContent = item.meta;
+        cards.forEach((card, idx) => {
+          const priceEl = card.querySelector('.store-price');
+          const unitEl = card.querySelector('.store-unit');
+          if (item.prices[idx]) {
+            priceEl.textContent = item.prices[idx].total;
+            unitEl.textContent = item.prices[idx].unit;
+          }
+        });
+        chips.forEach((chip) => {
+          const active = chip.dataset.medKey === key;
+          chip.className = active
+            ? 'med-chip px-3.5 py-1.5 rounded-full text-label-md font-body bg-light-primary text-light-on-primary transition-colors duration-state-change'
+            : 'med-chip px-3.5 py-1.5 rounded-full text-label-md font-body bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change';
+        });
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => selectMedicine(chip.dataset.medKey));
+      });
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.dataset.filter;
+          filterBtns.forEach((b) => {
+            const active = b.dataset.filter === mode;
+            b.className = active
+              ? 'filter-btn px-3.5 py-2 rounded text-label-md font-body bg-light-secondary text-light-on-secondary transition-colors duration-state-change'
+              : 'filter-btn px-3.5 py-2 rounded text-label-md font-body bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change';
+          });
+          cards.forEach((card) => {
+            if (mode === 'fresh') {
+              card.classList.toggle('hidden', card.dataset.fresh !== 'true');
+            } else if (mode === 'open') {
+              card.classList.toggle('hidden', card.dataset.open !== 'true');
+            } else {
+              card.classList.remove('hidden');
+            }
+          });
+        });
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const val = queryInput.value.toLowerCase();
+        if (val.includes('atorvastatin')) selectMedicine('atorvastatin');
+        else if (val.includes('azithromycin')) selectMedicine('azithromycin');
+        else if (val.includes('paracetamol') || val.includes('dolo')) selectMedicine('paracetamol');
+        else selectMedicine('metformin');
+      });
+    })();
+  </script>
+
+
+</body></html>
