@@ -56,7 +56,7 @@ export class MongoRepository implements IRepository {
 
   async init(): Promise<void> {
     await mongoose.connect(this.uri, {
-      serverSelectionTimeoutMS: 5000,
+      serverSelectionTimeoutMS: 10000,
     });
     const userCount = await UserModel.countDocuments();
     if (userCount === 0) {
@@ -153,7 +153,7 @@ export class MongoRepository implements IRepository {
     return SessionModel.findOne(
       {
         jti,
-        revokedAt: { $exists: false },
+        $or: [{ revokedAt: { $exists: false } }, { revokedAt: null }],
         expiresAt: { $gt: nowIso },
       },
       null,
@@ -163,7 +163,7 @@ export class MongoRepository implements IRepository {
 
   async revokeSession(jti: string): Promise<void> {
     await SessionModel.updateOne(
-      { jti, revokedAt: { $exists: false } },
+      { jti, $or: [{ revokedAt: { $exists: false } }, { revokedAt: null }] },
       { $set: { revokedAt: new Date().toISOString() } },
       { session: currentSession() }
     );
@@ -171,7 +171,7 @@ export class MongoRepository implements IRepository {
 
   async revokeSessionsByUserId(userId: string): Promise<void> {
     await SessionModel.updateMany(
-      { userId, revokedAt: { $exists: false } },
+      { userId, $or: [{ revokedAt: { $exists: false } }, { revokedAt: null }] },
       { $set: { revokedAt: new Date().toISOString() } },
       { session: currentSession() }
     );
@@ -179,7 +179,7 @@ export class MongoRepository implements IRepository {
 
   async revokeSessionsByTenantId(tenantId: string): Promise<void> {
     await SessionModel.updateMany(
-      { tenantId, revokedAt: { $exists: false } },
+      { tenantId, $or: [{ revokedAt: { $exists: false } }, { revokedAt: null }] },
       { $set: { revokedAt: new Date().toISOString() } },
       { session: currentSession() }
     );
