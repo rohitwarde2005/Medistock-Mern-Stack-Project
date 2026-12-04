@@ -11,6 +11,7 @@ import { apiRouter } from './routes/index.js';
 export function createApp() {
   const app = express();
 
+  app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use(helmet({ contentSecurityPolicy: false }));
   app.use(
@@ -29,6 +30,10 @@ export function createApp() {
   app.use(requestContextMiddleware);
   app.use('/api', apiRateLimiter);
   app.use(resolveOptionalAuth);
+
+  app.get('/', (_req, res) => {
+    res.json({ ok: true, service: 'medistock-api' });
+  });
 
   app.use('/api/v1', apiRouter);
   app.use('/api', apiRouter);

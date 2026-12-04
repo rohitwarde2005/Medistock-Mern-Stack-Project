@@ -5,7 +5,7 @@
 - `NODE_ENV`: `development` | `test` | `production`
 - `PORT`: Backend HTTP port (default `5000`)
 - `MONGODB_URI`: Optional MongoDB replica set connection string (e.g., `mongodb://localhost:27017/medistock` or Atlas URI). When unset, backend runs with JSON persistence (`../data/medistock-db.json`).
-- `JWT_SECRET`: Secret key for signing session JWTs (required in production; dev fallback never used in `NODE_ENV=production`).
+- `JWT_SECRET`: Secret key for signing session JWTs (recommended 32+ chars in production for persistent sessions across restarts; if omitted in production, an ephemeral random secret is generated per process with a warning log).
 - `CORS_ORIGIN`: Comma-separated allowed frontend origins (default `http://localhost:5173,http://localhost:3000`).
 - `JSON_DB_PATH`: Optional custom path for JSON store fallback.
 - `ENABLE_BACKGROUND_JOBS`: `true` | `false` (default `true` in non-test).
